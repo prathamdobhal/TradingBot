@@ -1,0 +1,56 @@
+2026-05-02 01:44:56 | INFO     | cli.py | ============================================================
+2026-05-02 01:44:56 | INFO     | cli.py | New order request received via CLI
+2026-05-02 01:45:05 | INFO     | client.py | Connecting to Binance Futures Testnet...
+2026-05-02 01:45:06 | INFO     | client.py | Successfully connected to Binance Futures Testnet ✓
+2026-05-02 01:45:06 | INFO     | orders.py | Placing order → symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.01 | price=None
+2026-05-02 01:45:06 | DEBUG    | orders.py | Sending MARKET order: BUY 0.01 BTCUSDT
+2026-05-02 01:45:06 | ERROR    | orders.py | Binance API error: 401 - Invalid API-key, IP, or permissions for action
+2026-05-02 01:45:06 | ERROR    | cli.py | Order failed with exception: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-02 01:48:08 | INFO     | cli.py | ============================================================
+2026-05-02 01:48:08 | INFO     | cli.py | New order request received via CLI
+2026-05-02 01:48:10 | INFO     | client.py | Connecting to Binance Futures Testnet...
+2026-05-02 01:48:11 | INFO     | client.py | Successfully connected to Binance Futures Testnet ✓
+2026-05-02 01:48:11 | INFO     | orders.py | Placing order → symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.01 | price=None
+2026-05-02 01:48:11 | DEBUG    | orders.py | Sending MARKET order: BUY 0.01 BTCUSDT
+2026-05-02 01:48:11 | ERROR    | orders.py | Binance API error: 401 - Invalid API-key, IP, or permissions for action
+2026-05-02 01:48:11 | ERROR    | cli.py | Order failed with exception: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-02 01:49:01 | INFO     | cli.py | ============================================================
+2026-05-02 01:49:01 | INFO     | cli.py | New order request received via CLI
+2026-05-02 01:49:03 | INFO     | client.py | Connecting to Binance Futures Testnet...
+2026-05-02 01:49:03 | INFO     | client.py | Successfully connected to Binance Futures Testnet ✓
+2026-05-02 01:49:03 | INFO     | orders.py | Placing order → symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.01 | price=None
+2026-05-02 01:49:03 | DEBUG    | orders.py | Sending MARKET order: BUY 0.01 BTCUSDT
+2026-05-02 01:49:04 | ERROR    | orders.py | Binance API error: 401 - Invalid API-key, IP, or permissions for action
+2026-05-02 01:49:04 | ERROR    | cli.py | Order failed with exception: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-05-02 01:53:44 | INFO     | cli.py | ============================================================
+2026-05-02 01:53:44 | INFO     | cli.py | New order request received via CLI
+2026-05-02 01:53:47 | ERROR    | client.py | Connection test failed: Auth failed: Path /fapi/v1/account, Method GET is invalid
+2026-05-02 01:53:47 | ERROR    | cli.py | Order failed with exception: Auth failed: Path /fapi/v1/account, Method GET is invalid
+2026-05-02 01:55:00 | INFO     | cli.py | ============================================================
+2026-05-02 01:55:00 | INFO     | cli.py | New order request received via CLI
+2026-05-02 01:55:02 | ERROR    | client.py | Connection test failed: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 01:55:02 | ERROR    | cli.py | Order failed with exception: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:04:30 | INFO     | cli.py | ============================================================
+2026-05-02 02:04:30 | INFO     | cli.py | New order request received via CLI
+2026-05-02 02:04:32 | ERROR    | client.py | Connection test failed: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:04:32 | ERROR    | cli.py | Order failed with exception: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:11:51 | INFO     | cli.py | ============================================================
+2026-05-02 02:11:51 | INFO     | cli.py | New order request received via CLI
+2026-05-02 02:11:53 | ERROR    | client.py | Connection test failed: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:11:53 | ERROR    | cli.py | Order failed with exception: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:13:49 | INFO     | cli.py | ============================================================
+2026-05-02 02:13:49 | INFO     | cli.py | New order request received via CLI
+2026-05-02 02:13:52 | ERROR    | client.py | Connection test failed: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:13:52 | ERROR    | cli.py | Order failed with exception: Auth failed: Invalid API-key, IP, or permissions for action
+2026-05-02 02:21:44 | INFO     | cli.py | ============================================================
+2026-05-02 02:21:44 | INFO     | cli.py | New order request received via CLI
+2026-05-02 02:21:46 | INFO     | client.py | Connected to Binance Futures Testnet ✓
+2026-05-02 02:21:46 | ERROR    | cli.py | Order failed with exception: 'BinanceClient' object has no attribute 'get_client'
+2026-05-02 02:23:36 | INFO     | cli.py | ============================================================
+2026-05-02 02:23:36 | INFO     | cli.py | New order request received via CLI
+2026-05-02 02:23:38 | INFO     | client.py | Connected to Binance Futures Testnet ✓
+2026-05-02 02:23:38 | INFO     | orders.py | Placing order → symbol=BTCUSDT | side=BUY | type=MARKET | qty=0.01 | price=None
+2026-05-02 02:23:38 | DEBUG    | client.py | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1777668818484, 'signature': 'b1d9a0cf4acbb5bf8f5ca49cb30ef0d897df2fcfe3f48f0829141b2aed7be384'}
+2026-05-02 02:23:38 | DEBUG    | client.py | Response: {'orderId': 13097613790, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'BymxyxBkUFuhJWFxy0cwzy', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777668818691}
+2026-05-02 02:23:38 | INFO     | orders.py | MARKET order placed. ID=13097613790
+2026-05-02 02:23:38 | INFO     | cli.py | Order completed successfully. ID=13097613790 STATUS=NEW

@@ -1,0 +1,10 @@
+# Ignore secret keys 
+.env
+
+# optional - you may want to include sample logs
+# logs/
+
+# Ignore Python virtual environment
+venv/
+__pycache__/
+*.pyc
